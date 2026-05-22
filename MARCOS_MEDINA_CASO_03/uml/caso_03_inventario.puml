@@ -1,0 +1,29 @@
+@startuml
+title Caso 03 - Inventario
+
+class Producto {
+    - _codigo
+    - _nombre
+    - _precio
+    - _stock
+    --
+    + __init__()
+    + hay_stock()
+    + modificar_stock()
+    + __str__()
+}
+
+class Inventario {
+    - _productos
+    --
+    + __init__()
+    + agregar_producto()
+    + buscar_producto()
+    + actualizar_stock()
+    + consultar_stock()
+    + __str__()
+}
+
+Inventario --> Producto
+
+@enduml
